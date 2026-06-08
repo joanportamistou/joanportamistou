@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hola 👋
+Soy estudiante de Desarrollo de Aplicaciones Web (DAW) y este repositorio sirve como centro de mis proyectos, ejercicios y experimentos mientras avanzo en mi aprendizaje como desarrollador.
+Proyectos Destacados
 
-<!--
-**joanportamistou/joanportamistou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔸 Proyecto 1 – App Gestion  Parking
+
+  Tecnologías: Java
+
+🔸 Proyecto 2 - JavaCar Sistema de alquiler de vehiculos
+
+   Tecnologías: Java
+
+🔸 Proyecto 2 – Travel Dashboard
+
+Tecnologías: HTML, CSS, JS
+
+🔸 Proyecto 3 – CV
+
+Tecnologías:  HTML CSS JS
