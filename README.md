@@ -12,10 +12,12 @@ JavaScript
 Datos
 SQL
 Bases de datos relacionales
+
 Sobre mí
 
 Mi enfoque cubre el ciclo completo del desarrollo: diseño de bases de datos con SQL, desarrollo de la lógica de negocio en Java aplicando principios de programación orientada a objetos y el framework Spring, y creación de interfaces web con HTML, CSS y JavaScript. Siempre con ganas de aprender y mejorar.
 
 Contacto:
 mail: jpormis@gmail.com
+
 Linkedin : https://www.linkedin.com/in/joan-p-89529133a/?skipRedirect=true
