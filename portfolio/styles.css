@@ -1,0 +1,121 @@
+/* Portfolio · Joan Porta */
+:root{
+  --paper:#f5f7fb;
+  --ink:#141826;
+  --cobalt:#1f3fd1;
+  --cobalt-soft:#e4e9fc;
+  --signal:#ffc93c;
+  --muted:#5d6475;
+  --line:#d6dbe7;
+  --display:"Bricolage Grotesque", system-ui, sans-serif;
+  --body:"Figtree", system-ui, sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800;margin-bottom:1.25rem}
+p{max-width:62ch}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:10;background:rgba(245,247,251,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.logo span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--cobalt);color:var(--signal);font-size:.95rem}
+.nav ul{list-style:none;display:flex;gap:1.75rem}
+.nav ul a{text-decoration:none;font-weight:500;color:var(--muted)}
+.nav ul a:hover{color:var(--cobalt)}
+@media (max-width:720px){.nav ul{display:none}}
+
+/* hero */
+.hero{padding:72px 0 96px;overflow-x:clip}
+body{overflow-x:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(3rem,8vw,6.2rem);font-weight:800}
+.hero h1 .last{color:var(--cobalt)}
+.hero .lede{font-size:clamp(1.15rem,2vw,1.4rem);margin:1.5rem 0 2rem;color:var(--ink)}
+.hero .lede strong{font-weight:600}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s ease, background .15s ease}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.status{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;color:var(--muted);margin-bottom:1.5rem}
+.status i{width:10px;height:10px;border-radius:50%;background:#1fae5b;box-shadow:0 0 0 4px #1fae5b22}
+
+/* the shipping label — the one memorable element */
+.label{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:22px;transform:rotate(2.5deg);box-shadow:10px 10px 0 var(--cobalt);position:relative;animation:drop .9s cubic-bezier(.2,.9,.3,1.2) both .2s}
+@keyframes drop{from{opacity:0;transform:translateY(-40px) rotate(-6deg)}to{opacity:1;transform:rotate(2.5deg)}}
+.label .row{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:12px 0;border-bottom:2px dashed var(--line)}
+.label .row:first-child{padding-top:0}
+.label dt{font-size:.8rem;color:var(--muted);font-weight:600}
+.label dd{font-family:var(--display);font-weight:600;font-size:1.05rem}
+.label .barcode{margin-top:16px;height:54px;display:flex;gap:2px}
+.label .barcode b{display:block;background:var(--ink);height:100%}
+.label .code{font-size:.85rem;letter-spacing:.2em;margin-top:6px;text-align:center}
+.stamp{position:absolute;right:-18px;top:-22px;background:var(--signal);border:2px solid var(--ink);border-radius:50%;width:96px;height:96px;display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:800;font-size:.85rem;line-height:1.1;transform:rotate(-12deg);animation:stamp .4s ease-out both 1.05s}
+@keyframes stamp{from{opacity:0;transform:scale(2) rotate(-12deg)}to{opacity:1;transform:scale(1) rotate(-12deg)}}
+@media (max-width:880px){.hero .wrap{grid-template-columns:1fr}.label{max-width:420px;margin:48px auto 0}.stamp{width:80px;height:80px;font-size:.75rem;top:-46px;right:-6px}}
+
+section{padding:88px 0;border-top:1px solid var(--line)}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+.about .big{font-family:var(--display);font-size:clamp(1.5rem,2.8vw,2.1rem);font-weight:600;line-height:1.25}
+.about p+p{margin-top:1rem}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:2rem}
+.facts div{border-left:3px solid var(--cobalt);padding-left:12px}
+.facts strong{display:block;font-family:var(--display);font-size:1.6rem}
+.facts span{font-size:.92rem;color:var(--muted)}
+@media (max-width:880px){.about .wrap{grid-template-columns:1fr;gap:24px}}
+
+/* projects */
+.project{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:40px 0;border-bottom:1px solid var(--line)}
+.project:last-child{border-bottom:none}
+.project:nth-child(even) .shot{order:2}
+.shot{aspect-ratio:16/10;border-radius:14px;border:2px solid var(--ink);overflow:hidden;background:var(--cobalt-soft);position:relative}
+.shot svg{width:100%;height:100%;display:block}
+.project h3{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin-bottom:.6rem}
+.project .kind{color:var(--cobalt);font-weight:600;margin-bottom:.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:1.1rem 0}
+.tags li{list-style:none;font-size:.85rem;font-weight:600;padding:.3rem .75rem;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.project a.more{font-weight:600;color:var(--cobalt);text-underline-offset:4px}
+@media (max-width:880px){.project{grid-template-columns:1fr;gap:20px}.project:nth-child(even) .shot{order:0}}
+
+/* skills */
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:2rem}
+.skills-grid h3{font-size:1.25rem;margin-bottom:.8rem;padding-bottom:.6rem;border-bottom:2px solid var(--ink)}
+.skills-grid ul{list-style:none}
+.skills-grid li{padding:.35rem 0;color:var(--ink)}
+.skills-grid .design h3{border-color:var(--cobalt);color:var(--cobalt)}
+@media (max-width:880px){.skills-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.skills-grid{grid-template-columns:1fr}}
+
+/* timeline: it is a real sequence */
+.timeline{list-style:none;margin-top:2rem;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 2.2rem 44px}
+.timeline li::before{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.timeline li.now::before{background:var(--signal)}
+.timeline .when{font-size:.92rem;color:var(--muted);font-weight:600}
+.timeline li.minor{color:var(--muted);font-size:.95rem}
+.timeline li.minor::before{width:14px;height:14px;left:3px;top:8px;border-width:2px;border-color:var(--muted)}
+.timeline h3{font-size:1.3rem;margin:.15rem 0 .3rem}
+
+/* contact */
+.contact{background:var(--cobalt);color:#fff;border-top:none}
+.contact h2{color:#fff}
+.contact .mail{display:inline-block;font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,5.5vw,4rem);color:var(--signal);text-decoration:none;border-bottom:4px solid var(--signal);line-height:1.1;margin:1rem 0 2rem;word-break:break-all}
+.contact .mail:hover{color:#fff;border-color:#fff}
+.contact p{color:#dfe5ff}
+.socials{display:flex;gap:12px;flex-wrap:wrap}
+.socials a{color:#fff;border:2px solid #fff;padding:.7rem 1.2rem;border-radius:999px;text-decoration:none;font-weight:600}
+.socials a:hover{background:#fff;color:var(--cobalt)}
+footer{padding:28px 0;font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
