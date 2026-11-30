@@ -1,5 +1,7 @@
 # Portfolio · Joan Porta
 
+🌐 **Web publicada:** https://joanportamistou-portfolio.vercel.app
+
 Web estática: `index.html` (estructura y JS) y `styles.css` (estilos). No necesita build. Sube los dos archivos juntos.
 
 ## Publicar en Vercel

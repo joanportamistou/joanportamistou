@@ -1,6 +1,8 @@
 ## Hola 👋
 Soy estudiante de Desarrollo de Aplicaciones Web (DAW) y este repositorio sirve como centro de mis proyectos, ejercicios y experimentos mientras avanzo en mi aprendizaje como desarrollador.
 
+🌐 **Portfolio:** https://joanportamistou-portfolio.vercel.app
+
 Tecnologias Aplicadas
 
 Backend
@@ -19,5 +21,7 @@ Mi enfoque cubre el ciclo completo del desarrollo: diseño de bases de datos con
 
 Contacto:
 mail: jpormis@gmail.com
+
+Portfolio: https://joanportamistou-portfolio.vercel.app
 
 Linkedin : https://www.linkedin.com/in/joan-p-89529133a/?skipRedirect=true
